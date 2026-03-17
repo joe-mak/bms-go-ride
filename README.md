@@ -1,7 +1,8 @@
 # BMS GO RIDE
 
-A new Flutter project.
+ระบบจองจักรยานไฟฟ้า
 
-## Getting Started
+## Changelog
 
-FlutterFlow projects are built to run on the Flutter _stable_ release.
+- 17 Mar 2026 : เพิ่มหน้า Splash
+- 1 Mar 2026 : First commit
