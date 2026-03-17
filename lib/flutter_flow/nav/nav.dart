@@ -128,6 +128,16 @@ GoRouter createRouter(AppStateNotifier appStateNotifier) {
         builder: (context, params) => AfterUsingWidget(),
       ),
       FFRoute(
+        name: SplashWidget.routeName,
+        path: SplashWidget.routePath,
+        builder: (context, params) => SplashWidget(
+          selectedUsername: params.getParam(
+            'selectedUsername',
+            ParamType.String,
+          ),
+        ),
+      ),
+      FFRoute(
         name: $u_i_library_3c2hbt.CoverWidget.routeName,
         path: $u_i_library_3c2hbt.CoverWidget.routePath,
         builder: (context, params) => $u_i_library_3c2hbt.CoverWidget(),

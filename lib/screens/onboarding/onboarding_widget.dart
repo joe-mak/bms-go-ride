@@ -9,6 +9,7 @@ import 'package:ff_theme/flutter_flow/flutter_flow_theme.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter_svg/flutter_svg.dart';
 import 'package:google_fonts/google_fonts.dart';
+import 'package:lottie/lottie.dart';
 import 'package:provider/provider.dart';
 import 'onboarding_model.dart';
 export 'onboarding_model.dart';
@@ -282,6 +283,15 @@ class _OnboardingWidgetState extends State<OnboardingWidget> {
                           isOverButton: false,
                           isSearchable: true,
                           isMultiSelect: false,
+                        ),
+                        Lottie.asset(
+                          'assets/jsons/goride_Animate.json',
+                          width: 200.0,
+                          height: 200.0,
+                          fit: BoxFit.contain,
+                          frameRate: FrameRate(120.0),
+                          repeat: false,
+                          animate: true,
                         ),
                         Padding(
                           padding: EdgeInsetsDirectional.fromSTEB(

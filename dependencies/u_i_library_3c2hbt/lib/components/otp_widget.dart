@@ -2,6 +2,7 @@ import '/flutter_flow/flutter_flow_timer.dart';
 import '/flutter_flow/flutter_flow_util.dart';
 import '/flutter_flow/flutter_flow_widgets.dart';
 import 'dart:ui';
+import 'package:flutter/services.dart';
 import 'package:pin_code_fields/pin_code_fields.dart';
 import 'package:stop_watch_timer/stop_watch_timer.dart';
 import 'package:ff_theme/flutter_flow/flutter_flow_theme.dart';
@@ -142,6 +143,7 @@ class _OtpWidgetState extends State<OtpWidget> {
               ),
               obscureText: false,
               keyboardType: TextInputType.number,
+              inputFormatters: [FilteringTextInputFormatter.digitsOnly],
               pinTheme: PinTheme(
                 fieldHeight: valueOrDefault<double>(
                   widget!.fieldSize,
